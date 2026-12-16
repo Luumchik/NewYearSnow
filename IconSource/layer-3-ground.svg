@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+ <stop offset="0" stop-color="#101A5C"/><stop offset=".55" stop-color="#2457C9"/><stop offset="1" stop-color="#6FC6F5"/></linearGradient>
+<radialGradient id="aur" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#9FE8FF" stop-opacity=".75"/><stop offset="1" stop-color="#9FE8FF" stop-opacity="0"/></radialGradient>
+<radialGradient id="vio" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#9B6BFF" stop-opacity=".65"/><stop offset="1" stop-color="#9B6BFF" stop-opacity="0"/></radialGradient>
+<linearGradient id="ice" gradientUnits="userSpaceOnUse" x1="330" y1="140" x2="690" y2="660">
+ <stop offset="0" stop-color="#FFFFFF"/><stop offset=".6" stop-color="#E4F6FF"/><stop offset="1" stop-color="#A9DCFF"/></linearGradient>
+<linearGradient id="far" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CDE8FF"/><stop offset="1" stop-color="#8FBDF0"/></linearGradient>
+<linearGradient id="near" gradientUnits="userSpaceOnUse" x1="0" y1="740" x2="0" y2="924"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#CFE3FA"/></linearGradient>
+<linearGradient id="red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF6B5E"/><stop offset="1" stop-color="#D81F36"/></linearGradient>
+<linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".65"/><stop offset=".35" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity=".35"/></linearGradient>
+<clipPath id="clip"><path d="M286 100H738C868 100 924 156 924 286V738C924 868 868 924 738 924H286C156 924 100 868 100 738V286C100 156 156 100 286 100Z"/></clipPath>
+</defs><path d="M100 720C220 650 330 665 450 715C580 770 700 640 924 665V924H100Z" fill="url(#far)"/><path d="M100 800C230 750 350 790 480 815C640 845 760 790 924 760V924H100Z" fill="url(#near)"/><path d="M100 862C260 830 420 868 560 858C720 846 820 830 924 842V924H100Z" fill="#fff"/></svg>

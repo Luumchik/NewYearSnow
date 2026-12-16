@@ -1,0 +1,254 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1A0000000000000000000001 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000011 /* main.swift */; };
+		1A0000000000000000000002 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000012 /* AppDelegate.swift */; };
+		1A0000000000000000000003 /* SnowScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000013 /* SnowScene.swift */; };
+		1A0000000000000000000004 /* SnowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000014 /* SnowView.swift */; };
+		1A00000000000000000000F1 /* WindowTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000F2 /* WindowTracker.swift */; };
+		1A00000000000000000000F3 /* Localization.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000F4 /* Localization.swift */; };
+		1A0000000000000000000005 /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000016 /* Settings.swift */; };
+		1A0000000000000000000006 /* ControlView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0000000000000000000017 /* ControlView.swift */; };
+		1A00000000000000000000A1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1A00000000000000000000A2 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1A0000000000000000000011 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		1A0000000000000000000012 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		1A0000000000000000000013 /* SnowScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnowScene.swift; sourceTree = "<group>"; };
+		1A0000000000000000000014 /* SnowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnowView.swift; sourceTree = "<group>"; };
+		1A00000000000000000000F2 /* WindowTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowTracker.swift; sourceTree = "<group>"; };
+		1A00000000000000000000F4 /* Localization.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Localization.swift; sourceTree = "<group>"; };
+		1A0000000000000000000016 /* Settings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Settings.swift; sourceTree = "<group>"; };
+		1A0000000000000000000017 /* ControlView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlView.swift; sourceTree = "<group>"; };
+		1A0000000000000000000015 /* NewYearSnow.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NewYearSnow.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1A00000000000000000000A2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1A0000000000000000000033 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1A0000000000000000000021 = {
+			isa = PBXGroup;
+			children = (
+				1A0000000000000000000022 /* NewYearSnow */,
+				1A0000000000000000000023 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000022 /* NewYearSnow */ = {
+			isa = PBXGroup;
+			children = (
+				1A0000000000000000000011 /* main.swift */,
+				1A0000000000000000000012 /* AppDelegate.swift */,
+				1A0000000000000000000013 /* SnowScene.swift */,
+				1A0000000000000000000014 /* SnowView.swift */,
+				1A0000000000000000000016 /* Settings.swift */,
+				1A00000000000000000000F2 /* WindowTracker.swift */,
+				1A00000000000000000000F4 /* Localization.swift */,
+				1A0000000000000000000017 /* ControlView.swift */,
+				1A00000000000000000000A2 /* Assets.xcassets */,
+			);
+			path = NewYearSnow;
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000023 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1A0000000000000000000015 /* NewYearSnow.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1A0000000000000000000031 /* NewYearSnow */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1A0000000000000000000043 /* Build configuration list for PBXNativeTarget "NewYearSnow" */;
+			buildPhases = (
+				1A0000000000000000000032 /* Sources */,
+				1A0000000000000000000033 /* Frameworks */,
+				1A0000000000000000000034 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NewYearSnow;
+			productName = NewYearSnow;
+			productReference = 1A0000000000000000000015 /* NewYearSnow.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1A0000000000000000000041 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = 1A0000000000000000000042 /* Build configuration list for PBXProject "NewYearSnow" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1A0000000000000000000021;
+			productRefGroup = 1A0000000000000000000023 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1A0000000000000000000031 /* NewYearSnow */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1A0000000000000000000034 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A00000000000000000000A1 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1A0000000000000000000032 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A0000000000000000000001 /* main.swift in Sources */,
+				1A0000000000000000000002 /* AppDelegate.swift in Sources */,
+				1A0000000000000000000003 /* SnowScene.swift in Sources */,
+				1A0000000000000000000004 /* SnowView.swift in Sources */,
+				1A0000000000000000000005 /* Settings.swift in Sources */,
+				1A00000000000000000000F1 /* WindowTracker.swift in Sources */,
+				1A00000000000000000000F3 /* Localization.swift in Sources */,
+				1A0000000000000000000006 /* ControlView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1A0000000000000000000051 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Debug;
+		};
+		1A0000000000000000000052 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		1A0000000000000000000053 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "New Year Snow";
+				INFOPLIST_KEY_CFBundleIconName = AppIcon;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.NewYearSnow;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		1A0000000000000000000054 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "New Year Snow";
+				INFOPLIST_KEY_CFBundleIconName = AppIcon;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.NewYearSnow;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1A0000000000000000000042 /* Build configuration list for PBXProject "NewYearSnow" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A0000000000000000000051 /* Debug */,
+				1A0000000000000000000052 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1A0000000000000000000043 /* Build configuration list for PBXNativeTarget "NewYearSnow" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A0000000000000000000053 /* Debug */,
+				1A0000000000000000000054 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1A0000000000000000000041 /* Project object */;
+}
