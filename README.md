@@ -2,7 +2,22 @@
 
 A full-screen New Year snowfall for macOS, plus a tractor that clears the snowdrifts.
 
-## Getting started
+## Installation
+You need a Mac with macOS 13 or later and Xcode 14 or later (free in the App Store).
+
+1. On the GitHub page, click **Code → Download ZIP** and unzip the file (or run `git clone https://github.com/Luumchik/NewYearSnow.git`).
+2. Open `NewYearSnow.xcodeproj` in Xcode.
+3. Select the **NewYearSnow** target → **Signing & Capabilities** and choose your Team, or keep "Sign to Run Locally".
+4. Choose **Product → Scheme → Edit Scheme → Run** and set **Build Configuration** to **Release**.
+5. Press **Cmd+B** to build.
+6. Choose **Product → Show Build Folder in Finder** and open `Products/Release`.
+7. Drag `NewYearSnow.app` to your **Applications** folder and open it.
+
+To start it automatically, turn on "Open at login" in the app's settings.
+
+To uninstall, turn off "Open at login", quit the app and move it from Applications to the Trash.
+
+## Run from Xcode
 1. Open `NewYearSnow.xcodeproj` in Xcode 14+ (macOS 13+).
 2. Target → Signing & Capabilities → choose your Team (or "Sign to Run Locally").
 3. Press Cmd+R.
